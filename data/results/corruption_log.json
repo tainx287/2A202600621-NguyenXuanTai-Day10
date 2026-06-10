@@ -1,0 +1,10 @@
+{
+  "original_rows": 23,
+  "dropped_rows": 4,
+  "blank_summary_rows": 4,
+  "noise_injected_rows": 4,
+  "truncated_title_rows": 4,
+  "stale_date_rows": 4,
+  "added_duplicate_rows": 3,
+  "final_corrupted_rows": 22
+}
